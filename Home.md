@@ -5,6 +5,6 @@
 
 **Welcome!**
 
-Here is a tiny little wiki, which should help you get the fire script working on your server.
+The fire script is a FiveM resource, which enables administrators with sufficient permissions (as set in `config.lua`) to create immersive extinguishable fires. Here is a tiny little wiki, which should help you get the fire script working on your server.
 The explanations and tutorials are provided in the links below.
 
