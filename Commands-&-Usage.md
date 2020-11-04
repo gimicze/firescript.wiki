@@ -19,3 +19,46 @@ First, we need to register a new fire configuration ("registered fire").
 - `<dispatch>`: **true** / **false** (default: false) - *should the script trigger dispatch when the fire gets started? (dispatch coords will be set to the coords where this command was triggered)*
 
   **Returns:** registeredFireID - *Note that the identifier is required to stop one specific whole registered fire.*
+
+Then, let's add some flames (sources of fire).
+
+`/addflame <spread> <chance>` *Adds a flame to a registered fire*
+- `<spread>`: **0 - ∞** (but stay low, for the sake of the server and your machine) - *how many times can the flame spread?*
+- `<chance>`: **0 - 100** - *how many chances out of 100 does the flame spread?* (not exactly percentage)
+
+  **Returns:** flameID - *Note that the identifier is required to remove it from the registered fire.*
+
+You can also remove the flame from the "registered fire" by:
+
+`/removeflame <registeredFireID> <flameID>` *Removes a flame from a registered fire*
+- `<registeredFireID>`: **int** - *the registered fire identifier*
+- `<flameID>`: **int** - *the flame identifier*
+
+Finally, let's start the fire.
+
+`/startregisteredfire <registeredFireID>` *Starts a registered fire*
+- `<registeredFireID>`: **int** - *the registered fire identifier*
+
+Don't need the configuration anymore? Let's remove it!
+
+`/removeregisteredfire <registeredFireID>` *Removes a registered fire*
+- `<registeredFireID>`: **int** - *the registered fire identifier*
+
+## Stopping a fire manually
+
+There are three ways of killing a fire manually (instead of extinguishing it).
+1. Stopping a particular fire by its ID.
+2. Stopping a group of fires spawned by the `/startregisteredfire` command.
+3. Stopping all fires at once.
+
+### Stopping a particular fire
+`/stopfire <fireID>` *Stops a particular fire*
+- `<fireID>`: **int** - *the fire identifier*
+
+### Stopping a group of fires
+
+`/stopregisteredfire <registeredFireID>` *Stops a registered fire*
+- `<registeredFireID>`: **int** - *the registered fire identifier*
+
+### Stopping all fires at once
+`/stopallfires` *Stops all the fires*
