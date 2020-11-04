@@ -1,5 +1,3 @@
-# Installing Fire Script
-
 1. Drop the folder `firescript` into your resources folder.
 2. Start the script: **a)** in the `server.cfg` file; **b)** through the console
 
