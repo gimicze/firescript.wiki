@@ -10,6 +10,7 @@ The explanations and tutorials are provided in the links below.
 
 [1. Installation](https://github.com/gimicze/firescript/wiki/Installation)  
 [2. Commands & Usage](https://github.com/gimicze/firescript/wiki/Commands-&-Usage)  
-[3. Gallery](https://github.com/gimicze/firescript/wiki/Gallery)
+[3. Events](https://github.com/gimicze/firescript/wiki/Events)  
+[4. Gallery](https://github.com/gimicze/firescript/wiki/Gallery)
 
 Thank you for using Fire Script!
