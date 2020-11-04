@@ -1,4 +1,3 @@
-# Commands & Usage
 Here I'll try to explain what each of the commands available does and which arguments they need.
 ## Starting a fire
 There are currently two options on how to create a fire.
