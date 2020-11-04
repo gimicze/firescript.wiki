@@ -1,0 +1,10 @@
+# FireScript
+> Original author: github.com/gimicze; 
+> Current version: `v1.3`; 
+> License: [GNU GPL v3](https://github.com/gimicze/firescript/blob/main/LICENSE)
+
+**Welcome!**
+
+Here is a tiny little wiki, which should help you get the fire script working on your server.
+The explanations and tutorials are provided in the links below.
+
