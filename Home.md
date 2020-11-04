@@ -12,3 +12,4 @@ The explanations and tutorials are provided in the links below.
 [2. Commands & Usage](https://github.com/gimicze/firescript/wiki/Commands-&-Usage)  
 [3. Gallery](https://github.com/gimicze/firescript/wiki/Gallery)
 
+Thank you for using Fire Script!
