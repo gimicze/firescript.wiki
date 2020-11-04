@@ -9,5 +9,6 @@ The fire script is a FiveM resource, which enables administrators with sufficien
 The explanations and tutorials are provided in the links below.
 
 [1. Installation](https://github.com/gimicze/firescript/wiki/Installation)
+
 [2. Commands & Usage](https://github.com/gimicze/firescript/wiki/Commands-&-Usage)
 
