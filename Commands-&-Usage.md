@@ -1,6 +1,6 @@
 Here I'll try to explain what each of the commands available does and which arguments they need.
 ## Whitelist system
-There is a whitelist system, which specifies which players (steam IDs) can use the fire script.
+There is a whitelist system, which specifies which players (steam IDs) can use the fire script. You can bypass the whitelist by adding ace permission `firescript.all` to the player's group.
 
 ### Adding a user to the WL
 `/firewl <action> <playerID>` *Adds or removes the specified player to the WL*
