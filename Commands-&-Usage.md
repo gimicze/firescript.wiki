@@ -1,4 +1,22 @@
 Here I'll try to explain what each of the commands available does and which arguments they need.
+## Whitelist system
+There is a whitelist system, which specifies which players (steam IDs) can use the fire script.
+
+### Adding a user to the WL
+`/firewl <action> <playerID>` *Adds or removes the specified player to the WL*
+- `<action>`: **add / remove** - *specifies the action*
+- `<playerID>`: **int** - *the player ID*
+
+  **Requires:** `command.firewl` ace permission
+### Reloading the WL
+`/firewlreload` *Reloads the whitelist from the config (discards any in-game changes)*
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Requires:** `command.firewlreload` ace permission
+
+`/firewlsave` *Saves the whitelist from the game to the whitelist.json file*
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Requires:** `command.firewlsave` ace permission
+
 ## Starting a fire
 There are currently two options on how to create a fire.
 1. Create a fire at your location instantly.
