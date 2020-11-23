@@ -1,3 +1,5 @@
+> Please note that OneSync (either legacy or infinity) needs to be enabled for the script to work properly, since it uses server-side coords calculations.
+
 1. Drop the folder `firescript` into your resources folder.
 2. Start the script: **a)** in the `server.cfg` file; **b)** through the console
 
