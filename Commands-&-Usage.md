@@ -98,4 +98,4 @@ There are three ways of killing a fire manually (instead of extinguishing it).
 ### Removing the navigation to the last call
 
 `/cleardispatch` *Clears the navigation to the last call*
-- `<dispatchID>`: **int** - *(optional) the dispatch call id (number) - if you send this parameter, the script will also remove the fire blip from the mpa.*
+- `<dispatchID>`: **int** - *(optional) the dispatch call id (number) - if you send this parameter, the script will also remove the fire blip from the map.*
