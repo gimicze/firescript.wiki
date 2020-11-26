@@ -79,3 +79,23 @@ There are three ways of killing a fire manually (instead of extinguishing it).
 
 ### Stopping all fires at once
 `/stopallfires` *Stops all the fires*
+
+## Dispatch system
+### Adding a user to the WL
+`/firedispatch <action> <playerID>` *Subscribes or unsubscribes the specified player to/from the dispatch manually*
+- `<action>`: **add / remove** - *specifies the action*
+- `<playerID>`: **int** - *the player ID*
+
+  **Requires:** `command.firewl` ace permission
+
+  **Note:** You can (and should) use the `fireDispatch:registerPlayer` event to subscribe/unsubscribe players.
+
+### Setting GPS to a specific dispatch call
+
+`/remindme <dispatchID>` *Stops a registered fire*
+- `<dispatchID>`: **int** - *the dispatch call id (number)*
+
+### Removing the navigation to the last call
+
+`/cleardispatch` *Clears the navigation to the last call*
+- `<dispatchID>`: **int** - *(optional) the dispatch call id (number) - if you send this parameter, the script will also remove the fire blip from the mpa.*
