@@ -92,7 +92,7 @@ There are three ways of killing a fire manually (instead of extinguishing it).
 
 ### Setting GPS to a specific dispatch call
 
-`/remindme <dispatchID>` *Stops a registered fire*
+`/remindme <dispatchID>` *Sets waypoint to the specified dispatch call*
 - `<dispatchID>`: **int** - *the dispatch call id (number)*
 
 ### Removing the navigation to the last call
