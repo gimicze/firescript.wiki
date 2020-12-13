@@ -32,8 +32,7 @@ There are currently two options on how to create a fire.
 ### Pre-defining a fire and then starting it
 First, we need to register a new fire configuration ("registered fire").
 
-`/registerfire <dispatch>` *Registers a new pre-defined fire*
-- `<dispatch>`: **true** / **false** (default: false) - *should the script trigger dispatch when the fire gets started? (dispatch coords will be set to the coords where this command was triggered)*
+`/registerfire` *Registers a new pre-defined fire*
 
   **Returns:** registeredFireID - *Note that the identifier is required to stop one specific whole registered fire.*
 
@@ -53,8 +52,9 @@ You can also remove the flame from the "registered fire" by:
 
 Finally, let's start the fire.
 
-`/startregisteredfire <registeredFireID>` *Starts a registered fire*
+`/startregisteredfire <registeredFireID> <triggerDispatch>` *Starts a registered fire*
 - `<registeredFireID>`: **int** - *the registered fire identifier*
+- `<triggerDispatch>`: **true** / **false** (default: false) - *should the script trigger dispatch when the fire gets started? (dispatch coords will be set to the coords where the fire was registered)*
 
 Don't need the configuration anymore? Let's remove it!
 
