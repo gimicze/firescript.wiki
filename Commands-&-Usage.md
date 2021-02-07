@@ -99,3 +99,25 @@ There are three ways of killing a fire manually (instead of extinguishing it).
 
 `/cleardispatch` *Clears the navigation to the last call*
 - `<dispatchID>`: **int** - *(optional) the dispatch call id (number) - if you send this parameter, the script will also remove the fire blip from the map.*
+
+## Random Fire Spawner
+`/randomfires <action> <p2>` *Manages the random fire spawner*
+- `<action>`: **add / remove / enable / disable** - *specifies the action*
+
+      add - adds specified registered fire into the spawner;
+      remove - opposite of add;
+
+      enable - enables the fire spawner (if not already);
+      disable - opposite of enable
+
+- `<p2>`: **int** - *(optional) registered fire identifier*
+
+  **Requires:** whitelist or `firescript.all` ace permission
+
+### Steps to get the fire spawner working
+- register a fire and remember the ID;
+- use `/randomfires add <ID>` to add the registered fire in the spawner; (replace <ID> with the registered fire's ID)
+- use `/randomfires enable` to start the spawner (if not started already; you can also let the spawner be started automatically in the config)
+
+### Notes
+- the spawner will not work unless conditions specified in the config are met
