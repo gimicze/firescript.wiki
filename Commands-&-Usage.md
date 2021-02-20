@@ -86,7 +86,7 @@ There are three ways of killing a fire manually (instead of extinguishing it).
 - `<action>`: **add / remove** - *specifies the action*
 - `<playerID>`: **int** - *the player ID*
 
-  **Requires:** `command.firewl` ace permission
+  **Requires:** `command.firedispatch` ace permission
 
   **Note:** You can (and should) use the `fireDispatch:registerPlayer` event to subscribe/unsubscribe players.
 
