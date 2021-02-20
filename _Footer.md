@@ -1,1 +1,1 @@
-Fire Script v1.6.10 by GIMI under the GNU GPL 3 license
+Fire Script v1.7.0 by GIMI under the GNU GPL 3 license
