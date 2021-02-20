@@ -1,6 +1,6 @@
 # FireScript
 > Original author: github.com/gimicze; 
-> Documentation version: `v1.6.10`; 
+> Documentation version: `v1.7.0`; 
 > License: [GNU GPL v3](https://github.com/gimicze/firescript/blob/main/LICENSE)
 
 **Welcome!**
