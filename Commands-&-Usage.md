@@ -29,7 +29,7 @@ There are currently two options on how to create a fire.
 
   **Returns:** fireID - *Note that the identifier is required to stop one specific fire.*
 
-### Pre-defining a fire and then starting it
+### Pre-defining a fire (creating a scenario) and then starting it
 First, we need to register a new fire configuration ("registered fire").
 
 `/registerfire` *Registers a new pre-defined fire*
@@ -72,7 +72,7 @@ There are three ways of killing a fire manually (instead of extinguishing it).
 `/stopfire <fireID>` *Stops a particular fire*
 - `<fireID>`: **int** - *the fire identifier*
 
-### Stopping a group of fires
+### Stopping a scenario
 
 `/stopregisteredfire <registeredFireID>` *Stops a registered fire*
 - `<registeredFireID>`: **int** - *the registered fire identifier*
@@ -104,7 +104,7 @@ There are three ways of killing a fire manually (instead of extinguishing it).
 `/randomfires <action> <p2>` *Manages the random fire spawner*
 - `<action>`: **add / remove / enable / disable** - *specifies the action*
 
-      add - adds specified registered fire into the spawner;
+      add - adds specified registered fire (scenario) into the spawner;
       remove - opposite of add;
 
       enable - enables the fire spawner (if not already);
@@ -115,7 +115,7 @@ There are three ways of killing a fire manually (instead of extinguishing it).
   **Requires:** whitelist or `firescript.all` ace permission
 
 ### Steps to get the fire spawner working
-- register a fire and remember the ID;
+- register a fire (create a scenario) and remember the ID;
 - use `/randomfires add <ID>` to add the registered fire in the spawner; (replace <ID> with the registered fire's ID)
 - use `/randomfires enable` to start the spawner (if not started already; you can also let the spawner be started automatically in the config)
 
