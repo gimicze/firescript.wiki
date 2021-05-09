@@ -32,16 +32,22 @@ There are currently two options on how to create a fire.
 ### Pre-defining a fire (creating a scenario) and then starting it
 First, we need to register a new fire configuration (scenario).
 
-`/registerscenario` *Registers a new pre-defined fire (scenario)*
+`/registerscenario <x> <y> <z>` *Registers a new pre-defined fire (scenario)*
+- `<x>`: **int** - *(optional)* specifies the x coordinate of dispatch call - leave empty to use your character's position
+- `<y>`: **int** - *(optional)* specifies the y coordinate of dispatch call - leave empty to use your character's position
+- `<z>`: **int** - *(optional)* specifies the z coordinate of dispatch call - leave empty to use your character's position
   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns:** scenarioID- *Note that the identifier is required to stop one specific scenario.*
 
 Now, let's add some flames (sources of fire).
 
-`/addflame <scenarioID> <spread> <chance> <>` *Adds a flame to a scenario*
+`/addflame <scenarioID> <spread> <chance> <x> <y> <z>` *Adds a flame to a scenario*
 - `<scenarioID>` - the scenario identifier
 - `<spread>`: **0 - ∞** (but stay low, for the sake of the server and your machine) - *how many times can the flame spread?*
 - `<chance>`: **0 - 100** - *how many chances out of 100 does the flame spread?* (not exactly percentage)
+- `<x>`: **int** - *(optional)* specifies the x coordinate of the flame - leave empty to use your character's position
+- `<y>`: **int** - *(optional)* specifies the y coordinate of the flame - leave empty to use your character's position
+- `<z>`: **int** - *(optional)* specifies the z coordinate of the flame - leave empty to use your character's position
 
   **Returns:** flameID - *Note that the identifier is required to remove it from the registered fire.*
 
