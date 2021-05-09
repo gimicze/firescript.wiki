@@ -33,8 +33,8 @@ There are currently two options on how to create a fire.
 First, we need to register a new fire configuration (scenario).
 
 `/registerscenario` *Registers a new pre-defined fire (scenario)*
-
-  **Returns:** scenarioID- *Note that the identifier is required to stop one specific scenario.*
+  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns:** scenarioID- *Note that the identifier is required to stop one specific scenario.*
 
 Now, let's add some flames (sources of fire).
 
