@@ -30,15 +30,16 @@ There are currently two options on how to create a fire.
   **Returns:** fireID - *Note that the identifier is required to stop one specific fire.*
 
 ### Pre-defining a fire (creating a scenario) and then starting it
-First, we need to register a new fire configuration ("registered fire").
+First, we need to register a new fire configuration (scenario).
 
-`/registerfire` *Registers a new pre-defined fire*
+`/registerscenario` *Registers a new pre-defined fire (scenario)*
 
-  **Returns:** registeredFireID - *Note that the identifier is required to stop one specific whole registered fire.*
+  **Returns:** scenarioID- *Note that the identifier is required to stop one specific scenario.*
 
-Then, let's add some flames (sources of fire).
+Now, let's add some flames (sources of fire).
 
-`/addflame <spread> <chance>` *Adds a flame to a registered fire*
+`/addflame <scenarioID> <spread> <chance> <>` *Adds a flame to a scenario*
+- `<scenarioID>` - the scenario identifier
 - `<spread>`: **0 - ∞** (but stay low, for the sake of the server and your machine) - *how many times can the flame spread?*
 - `<chance>`: **0 - 100** - *how many chances out of 100 does the flame spread?* (not exactly percentage)
 
@@ -46,26 +47,26 @@ Then, let's add some flames (sources of fire).
 
 You can also remove the flame from the "registered fire" by:
 
-`/removeflame <registeredFireID> <flameID>` *Removes a flame from a registered fire*
-- `<registeredFireID>`: **int** - *the registered fire identifier*
+`/removeflame <scenarioID> <flameID>` *Removes a flame from a scenario*
+- `<scenarioID>`: **int** - *the scenario identifier*
 - `<flameID>`: **int** - *the flame identifier*
 
 Finally, let's start the fire.
 
-`/startregisteredfire <registeredFireID> <triggerDispatch>` *Starts a registered fire*
-- `<registeredFireID>`: **int** - *the registered fire identifier*
+`/startscenario <scenarioID> <triggerDispatch>` *Starts a scenario*
+- `<scenarioID>`: **int** - *the scenario identifier*
 - `<triggerDispatch>`: **true** / **false** (default: false) - *should the script trigger dispatch when the fire gets started? (dispatch coords will be set to the coords where the fire was registered)*
 
 Don't need the configuration anymore? Let's remove it!
 
-`/removeregisteredfire <registeredFireID>` *Removes a registered fire*
-- `<registeredFireID>`: **int** - *the registered fire identifier*
+`/removescenario <scenarioID>` *Removes a scenario*
+- `<scenarioID>`: **int** - *the scenario identifier*
 
 ## Stopping a fire manually
 
 There are three ways of killing a fire manually (instead of extinguishing it).
 1. Stopping a particular fire by its ID.
-2. Stopping a group of fires spawned by the `/startregisteredfire` command.
+2. Stopping a group of fires (scenarios) spawned by the `/startscenario` command.
 3. Stopping all fires at once.
 
 ### Stopping a particular fire
@@ -74,8 +75,8 @@ There are three ways of killing a fire manually (instead of extinguishing it).
 
 ### Stopping a scenario
 
-`/stopregisteredfire <registeredFireID>` *Stops a registered fire*
-- `<registeredFireID>`: **int** - *the registered fire identifier*
+`/stopscenario <scenarioID>` *Stops a scenario*
+- `<scenarioID>`: **int** - *the scenario identifier*
 
 ### Stopping all fires at once
 `/stopallfires` *Stops all the fires*
@@ -104,7 +105,7 @@ There are three ways of killing a fire manually (instead of extinguishing it).
 `/randomfires <action> <p2>` *Manages the random fire spawner*
 - `<action>`: **add / remove / enable / disable** - *specifies the action*
 
-      add - adds specified registered fire (scenario) into the spawner;
+      add - adds specified scenario into the spawner;
       remove - opposite of add;
 
       enable - enables the fire spawner (if not already);
