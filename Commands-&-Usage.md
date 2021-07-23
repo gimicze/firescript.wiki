@@ -26,6 +26,7 @@ There are currently two options on how to create a fire.
 - `<spread>`: **0 - ∞** (but stay low, for the sake of the server and your machine) - *how many times can the fire spread?* - leave it at 0 if you only want one flame to be created.
 - `<chance>`: **0 - 100** - *how many chances out of 100 does the fire spread?* (not exactly percentage)
 - `<dispatch>`: **true** / **false** (default: false) - *should the script trigger dispatch?*
+- `<dispatchMessage>`: **string** (default: auto-generated) - *sets a custom dispatch message (leave empty to generate automatically)*
 
   **Returns:** fireID - *Note that the identifier is required to stop one specific fire.*
 
@@ -90,8 +91,9 @@ There are three ways of killing a fire manually (instead of extinguishing it).
 ## Dispatch system
 ### Adding a user to the WL
 `/firedispatch <action> <playerID>` *Subscribes or unsubscribes the specified player to/from the dispatch manually*
-- `<action>`: **add / remove** - *specifies the action*
-- `<playerID>`: **int** - *the player ID*
+- `<action>`: **add / remove / scenario** - *specifies the action*
+- `<playerID/scenarioID>`: **int** - *the player ID / the scenario ID (in case of par. #1 being scenario)*
+- `<dispatchMessage>`: **string** (default: auto-generated) - *sets and saves a custom message for the specified scenario (use only with par. #1 scenario)*
 
   **Requires:** `command.firedispatch` ace permission
 
